@@ -15,15 +15,15 @@
 - Every risk is checked against the approved authority; exceptions are queued before anything is sent.
 - Premium and claims bordereaux are produced in each carrier's own format, complete and on time.
 - Dashboards watch program health, caps, deadlines, exceptions, and data quality continuously.
-- Bordy is the AI agent on the MGA side: it helps teams understand exceptions, find answers in their program data, and draft follow-ups.
+- The AI-native agent on the MGA side helps teams understand exceptions, find answers in their program data, and draft follow-ups.
 
 ## Coverplane Claims
 
 - Claim evidence is organised into one file — documents, photos, and correspondence linked to the claim.
 - Each file is reviewed against its evidence, with citations back to the source and a clear view of what supports the claim and what is missing.
 - First notice of loss (FNOL) is checked for evidence gaps while the missing pieces can still be gathered.
-- Judra is the AI agent on the claims side: it reviews claim evidence and scores it, and prepares the handler's brief. Judra scores evidence; a human always decides the claim.
-- A customer's own external assistant can plug in alongside Judra.
+- The AI-native agent on the claims side reviews claim evidence and scores it, and prepares the handler's brief. It scores evidence; a human always decides the claim.
+- A customer's own external assistant can plug in alongside Coverplane's AI-native agents.
 
 ## Workflows and products
 
