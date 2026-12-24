@@ -1,0 +1,47 @@
+# Coverplane
+
+> Coverplane is an enterprise-ready, API-first platform with licensed modules for small MGAs and program administrators. Agentic AI assists with delegated-authority proof and claims evidence review, under enterprise-grade controls. Humans approve everything that counts; AI never decides a claim.
+
+## What it is
+
+- One platform, licensed modules: Coverplane MGA and Coverplane Claims, licensed separately or together.
+- Built for small MGAs and program administrators first. Carriers receive consistent, validated proof from every delegated program.
+- No rip-and-replace: Coverplane sits beside the systems a customer already runs. It is API-first and integration-ready, and its modules can be fed by external systems.
+- Everything in a customer's space can be exported in plain, usable formats.
+
+## Coverplane MGA
+
+- Authority agreements become approved rules, drafted by Coverplane and approved by the customer's team before anything is enforced.
+- Every risk is checked against the approved authority; exceptions are queued before anything is sent.
+- Premium and claims bordereaux are produced in each carrier's own format, complete and on time.
+- Dashboards watch program health, caps, deadlines, exceptions, and data quality continuously.
+- Bordy is the AI agent on the MGA side: it helps teams understand exceptions, find answers in their program data, and draft follow-ups.
+
+## Coverplane Claims
+
+- Claim evidence is organised into one file — documents, photos, and correspondence linked to the claim.
+- Each file is reviewed against its evidence, with citations back to the source and a clear view of what supports the claim and what is missing.
+- First notice of loss (FNOL) is checked for evidence gaps while the missing pieces can still be gathered.
+- Judra is the AI agent on the claims side: it reviews claim evidence and scores it, and prepares the handler's brief. Judra scores evidence; a human always decides the claim.
+- A customer's own external assistant can plug in alongside Judra.
+
+## Workflows and products
+
+- A visual workflow canvas lets teams design agentic workflows — steps, approvals, and hand-offs — and publish them to run their work.
+- Products are defined once in a Product Library; a licence is how a product is packaged for a customer. A customer's space shows only the modules they are licensed for.
+
+## Security and compliance
+
+- Tenant data is isolated: each organisation works in its own space, and its programs are never visible to another tenant.
+- Access is controlled by role; people see and do only what their role allows.
+- Sign-ins can require authenticator two-factor, with one-time recovery codes. Each tenant sets the policy for its own people.
+- The most sensitive actions sit behind a second, owner-held lock; until the owner sets it up, those actions stay closed.
+- Files are held in dedicated storage, separated by tenant and by type.
+- A full audit trail records uploads, approvals, exceptions, sends, and security events.
+- Compliance-ready by design: disciplined bordereaux reporting, controlled access, and a complete audit trail help MGAs meet their carrier and regulatory obligations. Coverplane supports customers' compliance; it does not replace it.
+
+## Access
+
+- Coverplane is onboarding a small number of design partners through early access.
+- Request early access: https://coverplane.com/#early-access
+- Contact: hello@coverplane.com
