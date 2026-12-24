@@ -231,31 +231,36 @@
     </div>
     <p class="subline">Built for small MGAs and program administrators first — on desktop, tablet, or phone.</p>
     <svg class="hero-art" viewBox="0 0 840 110" aria-hidden="true" focusable="false">
-      <defs><linearGradient id="hgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#00b7e9"/></linearGradient></defs>
-      <line x1="150" y1="55" x2="690" y2="55" stroke="url(#hgrad)" stroke-width="3" stroke-dasharray="0.1 11" stroke-linecap="round"/>
+      <defs>
+        <linearGradient id="hgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#00b7e9"/></linearGradient>
+        <radialGradient id="hhalo"><stop offset="0" stop-color="#00b7e9" stop-opacity=".45"/><stop offset="1" stop-color="#00b7e9" stop-opacity="0"/></radialGradient>
+      </defs>
+      <path d="M0 78 C140 40 260 96 420 62 C580 28 700 84 840 48" stroke="url(#hgrad)" stroke-width="1.6" fill="none" opacity=".35"/>
+      <path d="M0 92 C160 60 300 104 460 74 C620 46 720 96 840 66" stroke="url(#hgrad)" stroke-width="1.2" fill="none" opacity=".2"/>
       <g>
-        <circle cx="150" cy="55" r="31" fill="#ffffff" stroke="rgba(37,99,235,.25)" stroke-width="1.5"/>
-        <path d="M141 40 h14 l6 6 v20 a2 2 0 0 1 -2 2 h-18 a2 2 0 0 1 -2 -2 v-24 a2 2 0 0 1 2 -2 Z" fill="#112449"/>
-        <path d="M155 40 l6 6 h-6 Z" fill="#00b7e9"/>
-        <line x1="144" y1="54" x2="156" y2="54" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
-        <line x1="144" y1="60" x2="156" y2="60" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+        <polygon points="110,14 152,32 110,50 68,32" fill="#112449" opacity=".92"/>
+        <polygon points="110,40 152,58 110,76 68,58" fill="#2563eb" opacity=".78"/>
+        <polygon points="110,66 152,84 110,102 68,84" fill="#00b7e9" opacity=".85"/>
       </g>
-      <g>
-        <circle cx="420" cy="55" r="31" fill="#ffffff" stroke="rgba(37,99,235,.25)" stroke-width="1.5"/>
-        <path d="M420 38 v34 M403 55 h34" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="420" cy="38" r="5.5" fill="#2563eb"/><circle cx="420" cy="72" r="5.5" fill="#00b7e9"/>
-        <circle cx="403" cy="55" r="5.5" fill="#112449"/><circle cx="437" cy="55" r="5.5" fill="#2563eb"/>
-        <circle cx="420" cy="55" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+      <g stroke="#2563eb" stroke-width="1.3" opacity=".5">
+        <line x1="330" y1="34" x2="392" y2="68"/><line x1="330" y1="34" x2="452" y2="30"/>
+        <line x1="330" y1="34" x2="472" y2="74"/><line x1="392" y1="68" x2="452" y2="30"/>
+        <line x1="392" y1="68" x2="472" y2="74"/><line x1="452" y1="30" x2="472" y2="74"/>
+        <line x1="392" y1="68" x2="528" y2="50"/><line x1="472" y1="74" x2="528" y2="50"/><line x1="452" y1="30" x2="528" y2="50"/>
       </g>
-      <g>
-        <circle cx="690" cy="55" r="31" fill="#ffffff" stroke="rgba(37,99,235,.25)" stroke-width="1.5"/>
-        <rect x="676" y="40" width="28" height="30" rx="4" fill="#2563eb"/>
-        <line x1="681" y1="61" x2="681" y2="66" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-        <line x1="688" y1="57" x2="688" y2="66" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-        <line x1="695" y1="52" x2="695" y2="66" stroke="#00b7e9" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="706" cy="72" r="10" fill="#00b7e9"/>
-        <path d="M701.5 72.5 l3.2 3.2 l6 -6.4" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="452" cy="30" r="17" fill="url(#hhalo)"/><circle cx="528" cy="50" r="15" fill="url(#hhalo)"/>
+      <circle cx="330" cy="34" r="5" fill="#112449"/><circle cx="392" cy="68" r="6" fill="#2563eb"/>
+      <circle cx="452" cy="30" r="6.5" fill="#00b7e9"/><circle cx="472" cy="74" r="5" fill="#2563eb"/>
+      <circle cx="528" cy="50" r="6" fill="#112449"/>
+      <g stroke="url(#hgrad)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 9">
+        <line x1="586" y1="34" x2="694" y2="48"/><line x1="586" y1="55" x2="694" y2="55"/><line x1="586" y1="76" x2="694" y2="62"/>
       </g>
+      <circle cx="724" cy="55" r="19" fill="url(#hhalo)"/>
+      <circle cx="724" cy="55" r="12.5" fill="#00b7e9"/>
+      <path d="M718.6 55.6 l3.8 3.8 l7 -7.4" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="238" cy="26" r="2.4" fill="#2563eb" opacity=".6"/><circle cx="262" cy="84" r="2" fill="#00b7e9" opacity=".7"/>
+      <circle cx="586" cy="20" r="2.2" fill="#2563eb" opacity=".5"/><circle cx="790" cy="88" r="2.4" fill="#00b7e9" opacity=".6"/>
+      <circle cx="806" cy="24" r="2" fill="#112449" opacity=".45"/>
     </svg>
     <div class="proof" aria-label="Example monthly carrier proof">
       <p class="kicker">Monthly carrier proof</p>
@@ -312,14 +317,18 @@
       </div>
       <div class="card">
         <svg class="art" viewBox="0 0 220 96" width="200" aria-hidden="true" focusable="false">
-          <rect x="10" y="10" width="168" height="76" rx="10" fill="#ffffff" stroke="rgba(37,99,235,.25)"/>
-          <path d="M10 22 a12 12 0 0 1 12 -12 h144 a12 12 0 0 1 12 12 v10 H10 Z" fill="#112449"/>
-          <line x1="26" y1="46" x2="120" y2="46" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".55"/>
-          <line x1="26" y1="62" x2="104" y2="62" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".35"/>
-          <line x1="26" y1="78" x2="112" y2="78" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".2"/>
-          <circle cx="152" cy="46" r="8" fill="#00b7e9"/><path d="M148.4 46.4 l2.6 2.6 l4.8 -5.2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="152" cy="62" r="8" fill="#00b7e9"/><path d="M148.4 62.4 l2.6 2.6 l4.8 -5.2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="152" cy="78" r="8" fill="#2563eb"/><path d="M148.4 78.4 l2.6 2.6 l4.8 -5.2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs><linearGradient id="bgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#00b7e9"/></linearGradient></defs>
+          <g stroke="url(#bgrad)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.1 8">
+            <line x1="8" y1="26" x2="128" y2="40"/><line x1="8" y1="48" x2="128" y2="48"/><line x1="8" y1="70" x2="128" y2="56"/>
+          </g>
+          <circle cx="20" cy="27" r="3" fill="#112449"/><circle cx="52" cy="33" r="2.4" fill="#2563eb"/><circle cx="86" cy="39" r="2.4" fill="#00b7e9"/>
+          <g>
+            <polygon points="164,16 194,30 164,44 134,30" fill="#112449" opacity=".92"/>
+            <polygon points="164,38 194,52 164,66 134,52" fill="#2563eb" opacity=".78"/>
+            <polygon points="164,60 194,74 164,88 134,74" fill="#00b7e9" opacity=".85"/>
+          </g>
+          <circle cx="198" cy="80" r="10" fill="#00b7e9"/>
+          <path d="M193.6 80.6 l3.2 3.2 l6 -6.4" stroke="#fff" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <h3>Bordereaux, per carrier</h3>
         <p>Premium and claims bordereaux produced in each carrier's own format — complete, consistent, and on time.</p>
@@ -330,15 +339,19 @@
       </div>
       <div class="card">
         <svg class="art" viewBox="0 0 220 96" width="200" aria-hidden="true" focusable="false">
-          <path d="M40 48 H86 M120 48 C142 48 142 25 164 25 M120 48 C142 48 142 71 164 71" stroke="#2563eb" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-          <rect x="8" y="34" width="32" height="28" rx="8" fill="#112449"/>
-          <circle cx="24" cy="48" r="5" fill="#00b7e9"/>
-          <rect x="88" y="34" width="32" height="28" rx="8" fill="#2563eb"/>
-          <circle cx="104" cy="48" r="5" fill="#ffffff"/>
-          <rect x="168" y="11" width="32" height="28" rx="8" fill="#00b7e9"/>
-          <path d="M177 25 l4.5 4.5 l8 -8.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1.5 0)"/>
-          <rect x="168" y="57" width="32" height="28" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
-          <circle cx="184" cy="71" r="5" fill="#2563eb"/>
+          <defs><radialGradient id="chalo"><stop offset="0" stop-color="#00b7e9" stop-opacity=".45"/><stop offset="1" stop-color="#00b7e9" stop-opacity="0"/></radialGradient></defs>
+          <g stroke="#2563eb" stroke-width="1.2" opacity=".38">
+            <line x1="36" y1="30" x2="104" y2="18"/><line x1="36" y1="30" x2="104" y2="48"/><line x1="36" y1="30" x2="104" y2="78"/>
+            <line x1="36" y1="66" x2="104" y2="18"/><line x1="36" y1="66" x2="104" y2="48"/><line x1="36" y1="66" x2="104" y2="78"/>
+            <line x1="104" y1="18" x2="176" y2="32"/><line x1="104" y1="18" x2="176" y2="64"/>
+            <line x1="104" y1="48" x2="176" y2="32"/><line x1="104" y1="48" x2="176" y2="64"/>
+            <line x1="104" y1="78" x2="176" y2="32"/><line x1="104" y1="78" x2="176" y2="64"/>
+          </g>
+          <circle cx="104" cy="48" r="15" fill="url(#chalo)"/><circle cx="176" cy="32" r="14" fill="url(#chalo)"/>
+          <circle cx="36" cy="30" r="6" fill="#112449"/><circle cx="36" cy="66" r="6" fill="#2563eb"/>
+          <circle cx="104" cy="18" r="5.4" fill="#2563eb"/><circle cx="104" cy="48" r="6.5" fill="#00b7e9"/><circle cx="104" cy="78" r="5.4" fill="#112449"/>
+          <circle cx="176" cy="32" r="6.5" fill="#00b7e9"/><circle cx="176" cy="64" r="6" fill="#112449"/>
+          <path d="M172.8 32.4 l2.4 2.4 l4.4 -4.6" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <h3>Agentic workflows, on a canvas</h3>
         <p>Design the way your teams actually work on a visual workflow canvas — steps, approvals, and hand-offs you define, then publish. Published workflows run the work, with AI agents and people side by side; the platform's guardrails stay in charge.</p>
@@ -379,18 +392,23 @@
     <div class="grid two">
       <div class="card">
         <svg class="art" viewBox="0 0 220 96" width="200" aria-hidden="true" focusable="false">
-          <path d="M28 10 h66 l20 20 v56 H28 Z" fill="#ffffff" stroke="rgba(37,99,235,.25)"/>
-          <path d="M94 10 l20 20 H94 Z" fill="#00b7e9"/>
-          <line x1="40" y1="44" x2="102" y2="44" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".55"/>
-          <line x1="40" y1="58" x2="90" y2="58" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".35"/>
-          <line x1="40" y1="72" x2="96" y2="72" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".2"/>
-          <rect x="128" y="18" width="34" height="26" rx="5" fill="#112449"/>
-          <circle cx="139" cy="27" r="3.4" fill="#00b7e9"/>
-          <path d="M131 41 l9 -8 l7 6 l6 -4 l6 6 Z" fill="#2563eb"/>
-          <rect x="128" y="54" width="52" height="13" rx="6.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
-          <path d="M136 60.5 h20 M162 57.5 v6 M159 60.5 h6" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
-          <circle cx="106" cy="80" r="11" fill="#00b7e9"/>
-          <path d="M101.4 80.6 l3.4 3.4 l6.2 -6.6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs><radialGradient id="khalo"><stop offset="0" stop-color="#00b7e9" stop-opacity=".45"/><stop offset="1" stop-color="#00b7e9" stop-opacity="0"/></radialGradient></defs>
+          <path d="M30 12 h62 l18 18 v52 a4 4 0 0 1 -4 4 H30 a4 4 0 0 1 -4 -4 V16 a4 4 0 0 1 4 -4 Z" fill="#2563eb" opacity=".08"/>
+          <path d="M30 12 h62 l18 18 v52 a4 4 0 0 1 -4 4 H30 a4 4 0 0 1 -4 -4 V16 a4 4 0 0 1 4 -4 Z" fill="none" stroke="#2563eb" stroke-width="1.6" opacity=".65"/>
+          <path d="M92 12 l18 18 H92 Z" fill="#00b7e9" opacity=".8"/>
+          <g stroke="#2563eb" stroke-width="1.2" opacity=".5">
+            <line x1="46" y1="34" x2="66" y2="52"/><line x1="46" y1="34" x2="88" y2="38"/>
+            <line x1="66" y1="52" x2="88" y2="38"/><line x1="66" y1="52" x2="52" y2="70"/><line x1="66" y1="52" x2="90" y2="66"/>
+          </g>
+          <circle cx="66" cy="52" r="13" fill="url(#khalo)"/>
+          <circle cx="46" cy="34" r="4.6" fill="#112449"/><circle cx="88" cy="38" r="4.6" fill="#2563eb"/>
+          <circle cx="66" cy="52" r="5.6" fill="#00b7e9"/><circle cx="52" cy="70" r="4.2" fill="#2563eb"/><circle cx="90" cy="66" r="4.2" fill="#112449"/>
+          <path d="M126 30 C146 22 168 26 188 18" stroke="#00b7e9" stroke-width="1.6" fill="none" opacity=".6"/>
+          <path d="M126 52 C148 44 166 50 192 40" stroke="#2563eb" stroke-width="1.6" fill="none" opacity=".5"/>
+          <circle cx="150" cy="66" r="15" fill="url(#khalo)"/>
+          <circle cx="150" cy="66" r="10.5" fill="#00b7e9"/>
+          <path d="M145.6 66.6 l3.2 3.2 l6 -6.4" stroke="#fff" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="188" cy="18" r="2.4" fill="#2563eb"/><circle cx="192" cy="40" r="2.4" fill="#00b7e9"/>
         </svg>
         <h3>A claims queue that shows its work</h3>
         <p>Every claim arrives with its documents, photos, and correspondence linked to the file — the whole story in one place, not scattered across inboxes.</p>
