@@ -40,6 +40,13 @@
 - A full audit trail records uploads, approvals, exceptions, sends, and security events.
 - Compliance-ready by design: disciplined bordereaux reporting, controlled access, and a complete audit trail help MGAs meet their carrier and regulatory obligations. Coverplane supports customers' compliance; it does not replace it.
 
+## The team
+
+- The team behind Coverplane brings more than 25 years of enterprise architecture across insurance, banking and payments, including senior architecture work at a hyperscaler.
+- That background includes intelligent document processing at very large scale — a document platform that handled over a billion documents — and claims review automation.
+- Delegated authority and bordereaux are the team's home domain: the platform is built from first-hand experience of the work it supports.
+- The team is founder-led and deliberately small.
+
 ## Access
 
 - Coverplane is onboarding a small number of design partners through early access.
