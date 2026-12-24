@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request received — Coverplane</title>
+<meta name="description" content="Your early-access request has been received. We reply personally.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#112449">
+<style>
+  :root{
+    --navy:#112449; --blue:#2563eb; --deep:#1d4ed8; --cyan:#00b7e9;
+    --ink:#16283f; --muted:#55708c; --line:#dbe7f3; --bg:#f4f9ff;
+    --glow:0 10px 30px rgba(37,99,235,.25);
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+  a{color:var(--blue);text-decoration:none}
+  .nav{max-width:1080px;width:100%;margin:0 auto;padding:20px 24px;display:flex;align-items:center;gap:10px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--navy)}
+  .brand em{font-style:normal;color:var(--blue)}
+  .brand img{width:30px;height:30px}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:24px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--glow);max-width:560px;width:100%;padding:44px 40px;text-align:center}
+  .tick{display:inline-flex;width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--cyan));align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(37,99,235,.35),0 0 0 6px rgba(0,183,233,.14);margin-bottom:20px}
+  .tick svg{width:30px;height:30px}
+  h1{font-size:30px;line-height:1.25;margin:0 0 12px;color:var(--navy)}
+  h1 .grad{background:linear-gradient(92deg,var(--blue) 10%,var(--cyan) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  p{color:var(--muted);margin:0 0 16px}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--blue) 0%,var(--deep) 55%,#0e7490 130%);color:#fff;padding:12px 24px;border-radius:12px;font-weight:600;font-size:16px;border:1px solid rgba(29,78,216,.55);box-shadow:var(--glow);margin-top:8px}
+</style>
+</head>
+<body>
+  <div class="nav">
+    <span class="brand"><img src="/coverplane-logo.png" alt=""><span>cover<em>plane</em></span></span>
+  </div>
+  <main>
+    <div class="card">
+      <span class="tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <h1>Request received — <span class="grad">thank you.</span></h1>
+      <p>Your early-access request is with us. We reply personally — no newsletters, no spam — usually within a couple of working days.</p>
+      <p>If anything is urgent, write to <a href="mailto:hello@coverplane.com">hello@coverplane.com</a>.</p>
+      <a class="btn" href="/">Back to coverplane.com</a>
+    </div>
+  </main>
+</body>
+</html>
