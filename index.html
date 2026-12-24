@@ -168,8 +168,15 @@
   .step p{margin:0;color:#33506e;font-size:16px}
   .faq-list{display:grid;gap:16px;margin-top:34px;max-width:860px}
   .faq{background:var(--glass);backdrop-filter:blur(10px);border:1px solid var(--glass-line);border-left:3px solid var(--blue);border-radius:14px;padding:22px 26px;box-shadow:0 8px 26px rgba(17,36,73,.05)}
-  .faq h3{margin:0 0 6px;font-size:18px}
-  .faq p{margin:0;color:#33506e;font-size:16px}
+  .faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:18px;font-weight:700;color:var(--navy);letter-spacing:-.01em}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"";flex:none;width:10px;height:10px;border-right:2.5px solid var(--blue);border-bottom:2.5px solid var(--blue);transform:rotate(45deg);transition:transform .2s ease;margin-right:4px}
+  .faq[open] summary::after{transform:rotate(225deg)}
+  .faq summary:hover{color:var(--deep)}
+  .faq summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:6px}
+  .faq p{margin:10px 0 0;color:#33506e;font-size:16px}
+  .card .art{display:block;margin:0 0 14px}
+  .hero-art{display:block;width:100%;max-width:820px;height:auto;margin:30px 0 0}
   form.ea{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--glass-line);border-radius:20px;padding:30px;max-width:640px;margin-top:30px;box-shadow:var(--shadow)}
   form.ea label{display:block;font-weight:600;font-size:15px;margin:0 0 6px;color:var(--navy)}
   form.ea .field{margin-bottom:18px}
@@ -223,6 +230,33 @@
       <a class="btn ghost" href="#how">See how it works</a>
     </div>
     <p class="subline">Built for small MGAs and program administrators first — on desktop, tablet, or phone.</p>
+    <svg class="hero-art" viewBox="0 0 840 110" aria-hidden="true" focusable="false">
+      <defs><linearGradient id="hgrad" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#00b7e9"/></linearGradient></defs>
+      <line x1="150" y1="55" x2="690" y2="55" stroke="url(#hgrad)" stroke-width="3" stroke-dasharray="0.1 11" stroke-linecap="round"/>
+      <g>
+        <circle cx="150" cy="55" r="31" fill="#ffffff" stroke="rgba(37,99,235,.25)" stroke-width="1.5"/>
+        <path d="M141 40 h14 l6 6 v20 a2 2 0 0 1 -2 2 h-18 a2 2 0 0 1 -2 -2 v-24 a2 2 0 0 1 2 -2 Z" fill="#112449"/>
+        <path d="M155 40 l6 6 h-6 Z" fill="#00b7e9"/>
+        <line x1="144" y1="54" x2="156" y2="54" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="144" y1="60" x2="156" y2="60" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <g>
+        <circle cx="420" cy="55" r="31" fill="#ffffff" stroke="rgba(37,99,235,.25)" stroke-width="1.5"/>
+        <path d="M420 38 v34 M403 55 h34" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="420" cy="38" r="5.5" fill="#2563eb"/><circle cx="420" cy="72" r="5.5" fill="#00b7e9"/>
+        <circle cx="403" cy="55" r="5.5" fill="#112449"/><circle cx="437" cy="55" r="5.5" fill="#2563eb"/>
+        <circle cx="420" cy="55" r="4" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+      </g>
+      <g>
+        <circle cx="690" cy="55" r="31" fill="#ffffff" stroke="rgba(37,99,235,.25)" stroke-width="1.5"/>
+        <rect x="676" y="40" width="28" height="30" rx="4" fill="#2563eb"/>
+        <line x1="681" y1="61" x2="681" y2="66" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <line x1="688" y1="57" x2="688" y2="66" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <line x1="695" y1="52" x2="695" y2="66" stroke="#00b7e9" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="706" cy="72" r="10" fill="#00b7e9"/>
+        <path d="M701.5 72.5 l3.2 3.2 l6 -6.4" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </svg>
     <div class="proof" aria-label="Example monthly carrier proof">
       <p class="kicker">Monthly carrier proof</p>
       <h3>03 · Bordereau — your program, ready to send</h3>
@@ -277,6 +311,16 @@
         <p>Every risk is checked against your approved authority. Exceptions land in one queue that says what happened, why, and what to do next.</p>
       </div>
       <div class="card">
+        <svg class="art" viewBox="0 0 220 96" width="200" aria-hidden="true" focusable="false">
+          <rect x="10" y="10" width="168" height="76" rx="10" fill="#ffffff" stroke="rgba(37,99,235,.25)"/>
+          <path d="M10 22 a12 12 0 0 1 12 -12 h144 a12 12 0 0 1 12 12 v10 H10 Z" fill="#112449"/>
+          <line x1="26" y1="46" x2="120" y2="46" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+          <line x1="26" y1="62" x2="104" y2="62" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".35"/>
+          <line x1="26" y1="78" x2="112" y2="78" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".2"/>
+          <circle cx="152" cy="46" r="8" fill="#00b7e9"/><path d="M148.4 46.4 l2.6 2.6 l4.8 -5.2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="152" cy="62" r="8" fill="#00b7e9"/><path d="M148.4 62.4 l2.6 2.6 l4.8 -5.2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="152" cy="78" r="8" fill="#2563eb"/><path d="M148.4 78.4 l2.6 2.6 l4.8 -5.2" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
         <h3>Bordereaux, per carrier</h3>
         <p>Premium and claims bordereaux produced in each carrier's own format — complete, consistent, and on time.</p>
       </div>
@@ -285,6 +329,17 @@
         <p>Program health, caps, deadlines, exceptions, and data quality — watched continuously, not reconstructed at month-end.</p>
       </div>
       <div class="card">
+        <svg class="art" viewBox="0 0 220 96" width="200" aria-hidden="true" focusable="false">
+          <path d="M40 48 H86 M120 48 C142 48 142 25 164 25 M120 48 C142 48 142 71 164 71" stroke="#2563eb" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <rect x="8" y="34" width="32" height="28" rx="8" fill="#112449"/>
+          <circle cx="24" cy="48" r="5" fill="#00b7e9"/>
+          <rect x="88" y="34" width="32" height="28" rx="8" fill="#2563eb"/>
+          <circle cx="104" cy="48" r="5" fill="#ffffff"/>
+          <rect x="168" y="11" width="32" height="28" rx="8" fill="#00b7e9"/>
+          <path d="M177 25 l4.5 4.5 l8 -8.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1.5 0)"/>
+          <rect x="168" y="57" width="32" height="28" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+          <circle cx="184" cy="71" r="5" fill="#2563eb"/>
+        </svg>
         <h3>Agentic workflows, on a canvas</h3>
         <p>Design the way your teams actually work on a visual workflow canvas — steps, approvals, and hand-offs you define, then publish. Published workflows run the work, with AI agents and people side by side; the platform's guardrails stay in charge.</p>
       </div>
@@ -323,6 +378,20 @@
     <p class="lead">The same platform, tenancy, and audit trail as the MGA module — licensed on its own or alongside it. Claims organises claim evidence so handlers decide faster and can explain every decision. It scores evidence and routes work to humans; it never auto-decides a claim.</p>
     <div class="grid two">
       <div class="card">
+        <svg class="art" viewBox="0 0 220 96" width="200" aria-hidden="true" focusable="false">
+          <path d="M28 10 h66 l20 20 v56 H28 Z" fill="#ffffff" stroke="rgba(37,99,235,.25)"/>
+          <path d="M94 10 l20 20 H94 Z" fill="#00b7e9"/>
+          <line x1="40" y1="44" x2="102" y2="44" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+          <line x1="40" y1="58" x2="90" y2="58" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".35"/>
+          <line x1="40" y1="72" x2="96" y2="72" stroke="#2563eb" stroke-width="4" stroke-linecap="round" opacity=".2"/>
+          <rect x="128" y="18" width="34" height="26" rx="5" fill="#112449"/>
+          <circle cx="139" cy="27" r="3.4" fill="#00b7e9"/>
+          <path d="M131 41 l9 -8 l7 6 l6 -4 l6 6 Z" fill="#2563eb"/>
+          <rect x="128" y="54" width="52" height="13" rx="6.5" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+          <path d="M136 60.5 h20 M162 57.5 v6 M159 60.5 h6" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="106" cy="80" r="11" fill="#00b7e9"/>
+          <path d="M101.4 80.6 l3.4 3.4 l6.2 -6.6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
         <h3>A claims queue that shows its work</h3>
         <p>Every claim arrives with its documents, photos, and correspondence linked to the file — the whole story in one place, not scattered across inboxes.</p>
       </div>
@@ -450,42 +519,42 @@
     <p class="sec-label">07 · FAQ</p>
     <h2>Questions, answered plainly.</h2>
     <div class="faq-list">
-      <div class="faq">
-        <h3>What is Coverplane?</h3>
+      <details class="faq" open>
+        <summary>What is Coverplane?</summary>
         <p>Coverplane is an enterprise-ready platform with licensed modules for small MGAs and program administrators. Agentic AI does the legwork — turning delegated-authority agreements, everyday program data, and monthly reporting into clean, validated proof, and reviewing claim evidence with citations and confidence — while your people keep every decision.</p>
-      </div>
-      <div class="faq">
-        <h3>Who is Coverplane for?</h3>
+      </details>
+      <details class="faq">
+        <summary>Who is Coverplane for?</summary>
         <p>Coverplane is built for small MGAs and program administrators first. Carriers benefit from the other side: consistent, validated, compliance-ready proof from every delegated program, in bordereaux and in claims evidence.</p>
-      </div>
-      <div class="faq">
-        <h3>What do the MGA and Claims modules do?</h3>
+      </details>
+      <details class="faq">
+        <summary>What do the MGA and Claims modules do?</summary>
         <p>The MGA module turns your authority agreements into approved rules, checks every risk against them, queues exceptions before you send, and produces premium and claims bordereaux in each carrier's own format. The Claims module organises claim evidence into one file, reviews it with citations and confidence, checks first notice of loss for evidence gaps, and routes anything needing judgement to a human handler.</p>
-      </div>
-      <div class="faq">
-        <h3>What do Bordy and Judra do?</h3>
+      </details>
+      <details class="faq">
+        <summary>What do Bordy and Judra do?</summary>
         <p>Bordy is the AI agent on the MGA side — it helps your team understand exceptions, find answers in your program data, and draft follow-ups. Judra is the AI agent on the claims side — it reviews claim evidence and scores it, prepares the handler's brief, and surfaces what supports a claim and what is missing. Judra scores evidence; a human always decides the claim. If you already run your own external assistant, it can plug in alongside Judra.</p>
-      </div>
-      <div class="faq">
-        <h3>Does Coverplane replace our current systems?</h3>
+      </details>
+      <details class="faq">
+        <summary>Does Coverplane replace our current systems?</summary>
         <p>No — there is no rip-and-replace. Coverplane is API-first and integration-ready, and it sits beside the systems you already run: data in, proof out. Its modules can be fed by external systems, and everything in your space can be exported in plain, usable formats.</p>
-      </div>
-      <div class="faq">
-        <h3>How is our data isolated and secured?</h3>
+      </details>
+      <details class="faq">
+        <summary>How is our data isolated and secured?</summary>
         <p>Your organisation's data is isolated from every other tenant's, and people see and do only what their role allows. Sign-ins can require authenticator two-factor with one-time recovery codes, and the most sensitive actions sit behind a second, owner-held lock. Your files are held in dedicated storage, and everything that happens — uploads, approvals, exceptions, sends, security events — is recorded in a full audit trail. It is enterprise-grade security, built in rather than bolted on.</p>
-      </div>
-      <div class="faq">
-        <h3>How does Coverplane help with compliance?</h3>
+      </details>
+      <details class="faq">
+        <summary>How does Coverplane help with compliance?</summary>
         <p>Coverplane is compliance-ready by design: disciplined bordereaux reporting, controlled access, and a complete audit trail help you meet your carrier and regulatory obligations — and prove it at audit. Coverplane supports your compliance; it does not replace it.</p>
-      </div>
-      <div class="faq">
-        <h3>How much does Coverplane cost?</h3>
+      </details>
+      <details class="faq">
+        <summary>How much does Coverplane cost?</summary>
         <p>We are opening a small number of design-partner spots for MGAs and program administrators through early access. Request early access on this page and we will reply personally — it starts with a conversation, and there is no commitment.</p>
-      </div>
-      <div class="faq">
-        <h3>How do we get started?</h3>
+      </details>
+      <details class="faq">
+        <summary>How do we get started?</summary>
         <p>Fill in the early-access form on this page — it takes two minutes. We reply personally, learn about your program, and take it from there.</p>
-      </div>
+      </details>
     </div>
   </div>
 </section>
