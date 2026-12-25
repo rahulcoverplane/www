@@ -14,6 +14,10 @@
 - Authority agreements become approved rules, drafted by Coverplane and approved by the customer's team before anything is enforced.
 - Every risk is checked against the approved authority; exceptions are queued before anything is sent.
 - Premium and claims bordereaux are produced in each carrier's own format, complete and on time.
+- Premium reconciliation is available as an add-on to Coverplane MGA: every bordereau line is tied to the cash that actually moved through the trust account and to what the carrier's statement says it received.
+- Lines that do not tie are queued as exceptions, each with a named cause, and aged against the settlement dates in the binder — never against a guessed date.
+- The month closes with a signed-off proof pack in the carrier's own format; the totals on screen and in the pack come from the same records and always agree.
+- The close also watches the trust position: premium collected but not yet remitted, and premium remitted but never collected, surface as signals linked to the lines behind them.
 - Dashboards watch program health, caps, deadlines, exceptions, and data quality continuously.
 - The AI-native agent on the MGA side helps teams understand exceptions, find answers in their program data, and draft follow-ups.
 
